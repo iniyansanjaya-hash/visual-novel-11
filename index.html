@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Selamat Ulang Tahun</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="game-container">
+    <!-- Layer Background Gambar -->
+    <div id="bg-layer"></div>
+
+    <!-- Layer Sprite Karakter (Yansa) -->
+    <img id="char-sprite" src="" alt="Karakter" class="hidden">
+
+    <!-- LAYAR HOME -->
+    <div id="home-screen">
+      <div class="title-group">
+        <div id="game-title">SELAMAT ULANG TAHUN</div>
+        <div id="game-subtitle">Malam Ulang Tahun</div>
+      </div>
+      <button class="menu-btn" onclick="startGame()">Mulai</button>
+    </div>
+
+    <!-- LAYAR CERITA -->
+    <div id="story-screen" class="hidden">
+      <button id="back-home-btn" onclick="goHome()">← Home</button>
+
+      <div id="choices-box"></div>
+
+      <div id="dialogue-box" onclick="handleDialogueClick()">
+        <div id="speaker-name"></div>
+        <div id="dialogue-text"></div>
+        <div id="tap-hint">lanjut ▼</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
