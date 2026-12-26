@@ -25,7 +25,7 @@ const story = {
     speaker: "Kamu",
     text: "Yansa terlihat gembira malam ini apalagi tatkala kini kue ulang tahun kecil yang tadi kubawa ada di tangannya, matanya berbinar, aku tersenyum namun dapat dengan jelas kurasakan logam pisau yang ada di sakuku, malam ini aku akan mengakhirinya, karena monster ini tidak semestinya berada disini.",
     choices: [
-      { text: "\"Selamat ulang tahun, Yansa. Kamu... senang?\"", target: "bertanya" },
+      { text: "\"Selamat ulang tahun, Yansa. Kamu... senang?\"", target: "tanya_kabar" },
       { text: "\"Kamu bukan Yansa, kan?\"", target: "curiga" }
     ]
   },
